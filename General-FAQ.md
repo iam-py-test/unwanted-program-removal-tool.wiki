@@ -7,3 +7,6 @@ PUP test file: https://github.com/iam-py-test/unwanted-program-removal-tool/blob
 Cryptominer (harmful) test file: https://github.com/iam-py-test/unwanted-program-removal-tool/blob/main/test_files/cryptominer.txt<br>
 Trojan test file: https://github.com/iam-py-test/unwanted-program-removal-tool/blob/main/test_files/trojan.txt<br>
 Ransomware test file: https://github.com/iam-py-test/unwanted-program-removal-tool/blob/main/test_files/ransomware.txt
+
+### What are _Heuristics_ detentions?
+Detentions which start with `Heuristics` are detected using the Unwanted Program Removal Tool's heuristics, which are broader and more advanced signatures. The UPRT's heuristics are more effective against advanced threats than its normal signatures, but have more False Positives. If you encounter a False Positive, please report it [here](https://github.com/iam-py-test/unwanted-program-removal-tool/issues). 
